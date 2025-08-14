@@ -31,7 +31,7 @@ function App() {
           <Route path="/login" element={<Login />} />
           <Route path="/signup" element={<Signup />} />
           <Route path="/otp-login" element={<OTPLogin />} />
-          <Route path="/adminpage/*" element={<AdminPage />} />
+          <Route path="/adminpage" element={<AdminPage />} />
           <Route path="/admin-login" element={<AdminLogin />} />
           <Route path="/admin" element={
             <AdminRoute>
